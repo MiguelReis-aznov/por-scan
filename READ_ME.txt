@@ -38,3 +38,13 @@ Run the script from the command line:
 
 ```bash
 python scanport.py <target> <start_port> <end_port>
+
+⚠️ Ethical Notice
+
+This tool is intended only for educational purposes.
+
+Do NOT scan networks or systems without explicit authorization
+
+Unauthorized scanning may be illegal in many countries
+
+Always follow ethical hacking principles.
